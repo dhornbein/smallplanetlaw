@@ -3,21 +3,28 @@ phone:
   number: '+13035354311'
 email: hello@smallplanetlaw.com
 tagline: Protect What Matters Most
-footerAffiliations: |-
+footerAffiliations: |
   Colorado Bar Association, Trust & Estates Section Member
 
-  Colorado Green Business Network (CGBN) Certified Business Applicant
+  Colorado Green Business Network (CGBN) - Silver Level Certified Business
 
   Serving Colorado Families with Care and Conscience.
 footerDisclaimer: >-
-  The information contained on this website is deemed reliable, but not guaranteed. Nothing in this website shall be deemed legal advice and your use of this site or contact of Small Planet Law LLC does not create an attorney-client relationship. By using this website you agree to the terms and conditions set forth in this disclaimer.
+  The information contained on this website is deemed reliable, but not
+  guaranteed. Nothing in this website shall be deemed legal advice and your use
+  of this site or contact of Small Planet Law LLC does not create an
+  attorney-client relationship. By using this website you agree to the terms and
+  conditions set forth in this disclaimer.
 seo:
   defaultDescription: >-
-    Small Planet Law LLC offers personalized estate planning in Colorado, including wills, trusts, powers of attorney, and green legacy options. Clear guidance, sustainable choices, and expert legal support that puts people and the planet first.
+    Small Planet Law LLC offers personalized estate planning in Colorado,
+    including wills, trusts, powers of attorney, and green legacy options. Clear
+    guidance, sustainable choices, and expert legal support that puts people and
+    the planet first.
   titleSuffix: Small Planet Law, Denver CO
 address:
   line1: 355 S. Teller St. Ste 200
-  line2: Lakewood, Colorado 80026
+  line2: Lakewood, Colorado 80226
 bookingCta:
   label: Book A Call
   url: https://app.lawmatics.com/forms/share/87520261-e73c-4bc1-927d-dbc8dee65af8
